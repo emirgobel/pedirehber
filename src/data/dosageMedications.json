@@ -1,0 +1,30 @@
+[
+  {
+    "id": "parasetamol",
+    "label": "Parasetamol",
+    "unit": "mg",
+    "dosagePerKg": 15,
+    "maxDose": 500
+  },
+  {
+    "id": "ibuprofen",
+    "label": "İbuprofen",
+    "unit": "mg",
+    "dosagePerKg": 10,
+    "maxDose": 400
+  },
+  {
+    "id": "amoksisilin",
+    "label": "Amoksisilin",
+    "unit": "mg",
+    "dosagePerKg": 25,
+    "maxDose": 1000
+  },
+  {
+    "id": "sefaleksin",
+    "label": "Sefaleksin",
+    "unit": "mg",
+    "dosagePerKg": 12.5,
+    "maxDose": 500
+  }
+]

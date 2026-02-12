@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Parol Şurup",
+    "activeIngredient": "Parasetamol",
+    "category": "Ateş Düşürücüler"
+  },
+  {
+    "id": 2,
+    "name": "Dolven Şurup",
+    "activeIngredient": "İbuprofen",
+    "category": "Ateş Düşürücüler"
+  },
+  {
+    "id": 3,
+    "name": "Augmentin",
+    "activeIngredient": "Amoksisilin + Klavulanik Asit",
+    "category": "Antibiyotikler"
+  },
+  {
+    "id": 4,
+    "name": "Zinnat",
+    "activeIngredient": "Sefuroksim Aksetil",
+    "category": "Antibiyotikler"
+  },
+  {
+    "id": 5,
+    "name": "Devit-3",
+    "activeIngredient": "Kolekalsiferol (D3 Vitamini)",
+    "category": "Vitaminler"
+  },
+  {
+    "id": 6,
+    "name": "Ocean Mummy",
+    "activeIngredient": "Omega-3 + Vitamin D",
+    "category": "Vitaminler"
+  }
+]
